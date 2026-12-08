@@ -1,0 +1,15 @@
+newmtl fabric
+Ka 0.45 0.37 0.29
+Kd 0.78 0.67 0.55
+Ks 0.12 0.12 0.12
+Ns 24
+d 1.0
+illum 2
+
+newmtl wood
+Ka 0.20 0.13 0.08
+Kd 0.38 0.25 0.15
+Ks 0.18 0.15 0.12
+Ns 40
+d 1.0
+illum 2
